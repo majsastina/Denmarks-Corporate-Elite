@@ -2,7 +2,7 @@
 
 This repository contains the data and needed to reproduce the analyses in:
 
-> Grosen, Majsa Stina. [2027]. "[Fracturing of what? The Consolidation of the Corporate Elite Network in a Small Open Economy]." *Social Forces*. [DOI ]
+> Grosen, Majsa Stina. [2027]. "Fracturing of what? The Consolidation of the Corporate Elite Network in a Small Open Economy." *Social Forces*.
 
 The repository provides two datasets: one covering the hundred largest companies, their sector and size (number of employees, revenue, and equity capital) observed at five-year intervals from 1973 to 2023 (1973, 1978, …, 2023). The other dataset covers their CEOs and board members. They allow analysis of the long-term development of the Danish big business segment and the corporate inner circle network.
 
