@@ -27,11 +27,6 @@ The affiliation data contain names of individuals who held CEO or board position
 If you use these data, please cite the article above and this repository:
 > Grosen, Majsa Stina. [Year]. *The Danish Corporate Elite, 1973–2023: Data Replication Files*. [Version]. [Repository URL or Zenodo DOI].
 
-## License
-
-- Data: [CC BY 4.0]
-- Code: [MIT]
-
 ## Acknowledgements
 
 The data were collected as part of the research project CLONE – Consequences of Long-term Organizational Embeddedness, Department of Organization, Copenhagen Business School. Data was collected in collaboration with Caroline Ahler Christesen, Jakob Dupont Sørensen, Elias Paludan, Christoph Houman Ellersgaard, and Hubert Buch-Hansen. Furthermore, I wish to thank Martin Jes Iversen for granting me access to the Mapping Corporate Denmark database.
