@@ -1,4 +1,4 @@
-# The Danish Corporate Elite, 1973–2023: Data Replication Files
+# The Danish Corporate Elite, 1973–2023: Data Replication Data
 
 This repository contains the data and needed to reproduce the analyses in:
 
