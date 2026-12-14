@@ -11,7 +11,7 @@ The repository provides two datasets: one covering the hundred largest companies
 ### Companies
 - **Population:** the hundred largest companies in Denmark in each observation year, ranked by the composite size measure based on number of employees, revenue, and equity capital.
 - **Years:** 1973, 1978, 1983, 1988, 1993, 1998, 2003, 2008, 2013, 2018, 2023.
-- **Key variables:** company name, year, revenue, revenue relative to GDP, sector (finance, industry, services, agriculture, transport).
+- **Key variables:** company name, year, rank, revenue, employees, equity capital, sector (finance, industry, services, agriculture, transport).
 
 ### Board members and CEOs
 - **Population** CEOs and board members of the companies above in each observation year.
