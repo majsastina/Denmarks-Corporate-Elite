@@ -1,6 +1,6 @@
 # The Danish Corporate Elite, 1973–2023: Replication Data
 
-This repository contains the data and needed to reproduce the analyses in:
+This repository contains the data needed to reproduce the analyses in:
 
 > Grosen, Majsa Stina. [2027]. "Fracturing of what? The Consolidation of the Corporate Elite Network in a Small Open Economy." *Social Forces*.
 
