@@ -22,11 +22,6 @@ The repository provides two datasets: one covering the hundred largest companies
 
 The affiliation data contain names of individuals who held CEO or board positions in large companies. This information is publicly available from company reports and registers.
 
-## Citation
-
-If you use these data, please cite the article above and this repository:
-> Grosen, Majsa Stina. [Year]. *The Danish Corporate Elite, 1973–2023: Data Replication Files*. [Version]. [Repository URL or Zenodo DOI].
-
 ## Acknowledgements
 
 The data were collected as part of the research project CLONE – Consequences of Long-term Organizational Embeddedness, Department of Organization, Copenhagen Business School. Data was collected in collaboration with Caroline Ahler Christesen, Jakob Dupont Sørensen, Elias Paludan, Christoph Houman Ellersgaard, and Hubert Buch-Hansen. Furthermore, I wish to thank Martin Jes Iversen for granting me access to the Mapping Corporate Denmark database.
